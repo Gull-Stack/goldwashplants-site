@@ -10,6 +10,7 @@ const SALES_EMAIL = process.env.SITE_EMAIL || 'chase@goldwashplants.com';
 // Gull-Stack/walkthru-labs → shared/lead-spam-filter.js; this is a synced copy,
 // so fix it there and re-run shared/sync-lead-spam-filter.sh, not here.
 import { classifyLead } from './lead-spam-filter.js';
+import { saveLead, markLead } from './_hoodoo-leads.js';
 // Must be on a domain authenticated in SendGrid. goldwashplants.com is
 // authenticated (DKIM selector gwp/gwp2, return path em.goldwashplants.com),
 // so the From domain aligns with the site and passes the domain's own
@@ -271,6 +272,14 @@ export default async function handler(req, res) {
       }
     }
 
+    // Also in the table the Hoodoo HQ reads. A failed Turnstile check can be a real buyer and
+    // goes to Bryce, not the client, so it is kept and marked. Pitches and spam stay out.
+    const heldForCheck = Boolean(flaggedReason) && flaggedReason.startsWith('turnstile_');
+    const copyId = !flaggedReason || heldForCheck
+      ? await saveLead('gold-wash-plants', { ...leadData, service: leadData.interest, address: leadData.location })
+      : null;
+    if (copyId && !SENDGRID_API_KEY) await markLead(copyId, false, 'no_api_key');
+
     // Always notify sales (clean OR flagged) so a real lead is never silently
     // dropped; flagged leads are clearly marked for review. The confirmation
     // email to the submitter is sent only for clean leads.
@@ -347,6 +356,7 @@ export default async function handler(req, res) {
       });
       console.log(`[LEAD] name="${leadData.name}" flagged=${flaggedReason || 'no'} notify=${notify.ok ? 'sent' : `FAILED ${notify.status} ${notify.detail}`}`);
       if (!notify.ok) console.error(`[LEAD] 🔴 notification FAILED: ${notify.status} ${notify.detail}`);
+      if (copyId) await markLead(copyId, notify.ok && !flaggedReason, flaggedReason || (notify.ok ? '' : `email ${notify.status}`));
 
       // Mark email as sent in Supabase (best-effort, never fatal)
       if (savedLead?.[0]?.id && SUPABASE_URL && SUPABASE_KEY) {
