@@ -29,6 +29,14 @@ Auto-deploys from `main` (autoAlias to production).
 
 ## Session Log
 
+### 2026-12-31 (later): Two questions go to Chase; the Mac mini desk edits the site when he answers
+
+- Questions to Chase Shillig from bryce@usehoodoo.ai: does he take trade-ins, and is $150,000 to $400,000 fair for a full small setup. Bryce Morgan asked for the email and for the mini to act on the answer.
+- What to change for each answer, with files: `docs/notes.md`, "Two questions for Chase Shillig".
+- Path: Chase's reply reaches Hoodoo HQ (fast lane, read every 10 minutes), HQ files a task, the desk on the Mac mini opens a draft pull request. The desk cannot merge. A person merges, and that publishes.
+- The mini has its own clone at `~/Code/goldwashplants-site`. The build passes there.
+- Next: watch the first run. It has not been tested with a real reply.
+
 ### 2026-12-31: Ranking drop; fine gold and trommel pages rewritten
 
 - Semrush, 23 to 30 Dec: visibility 41.34% (down 8.05). "fine gold recovery equipment" went 1 to 4, "high recovery gold wash plant" 1 to 6. No outage, noindex or site change explains it. The two pages behind the main terms were thin, last touched in May.

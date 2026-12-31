@@ -6,6 +6,28 @@ narrative belongs in the CLAUDE.md Session Log.
 Write for someone who was not in the room: no "as discussed", no bare pronouns.
 Never put passwords, API keys, or tokens in this file.
 
+## Two questions for Chase Shillig (emailed 31 Dec 2026): what to change when he answers
+
+Bryce Morgan asked for this on 31 Dec 2026: when Chase answers, the Mac mini desk
+takes the answer and edits the site. The figures below are Chase's to give. Using
+a number that Chase wrote is not "setting a price". Never use a number he did not write.
+
+**1. Does he take trade-ins toward a bigger plant?** Two pages say he does; nobody has confirmed it.
+- `src/blog/choosing-right-size-gold-wash-plant.njk`: "Trade up later: We offer trade-in credit toward larger units"
+- `src/blog/buying-gold-wash-plant-from-usa.njk`: "Upgrade programs: Future equipment upgrades and trade-ins"
+- Yes: keep both lines. Add a condition only if Chase gave one.
+- No: remove both list items.
+- `used-vs-new-gold-wash-plant.njk` talks about dealers in general. Leave it alone.
+
+**2. Is $150,000 to $400,000 fair for a full small setup (plant, excavator or loader, water, screens)?**
+- `src/blog/gold-mining-equipment-buyers-guide-2026.njk` has it three times: the FAQ schema, the quick-answer box and the visible FAQ. All three must match.
+- Yes: no change.
+- A new range: change all three. The "$150,000-$250,000" investment line lower on that page is a separate tier. Say in the pull request if it no longer fits.
+- "Don't publish a number": remove the total from all three.
+
+If the answer is unclear, or covers only one question, do the clear part and say what is missing.
+Then run `npm run build`, add a session log entry, and open a draft pull request. Merging to main publishes the site.
+
 ## Who
 
 - **Chase Shillig** — owner, chase@goldwashplants.com, +1 661-810-1844, texts

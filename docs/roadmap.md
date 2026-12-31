@@ -16,6 +16,9 @@ more sales. If he does not, the retainer stays and we spend no more effort.
   question: how many did he talk to, and did any buy? Nothing below starts
   until he answers.
 
+- **Waiting on Chase (email, 31 Dec 2026):** trade-ins, and the $150,000 to $400,000
+  setup cost. The Mac mini desk edits the pages when he answers (`docs/notes.md`).
+
 - **Ranking fix shipped 31 Dec 2026** (Bryce asked). Fine gold and trommel
   pages rewritten. Check ranks late Jan 2027. Black sand and
   highbanker articles (PRs #9, #10) published the same day.
