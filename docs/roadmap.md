@@ -17,8 +17,8 @@ more sales. If he does not, the retainer stays and we spend no more effort.
   until he answers.
 
 - **Ranking fix shipped 31 Dec 2026** (Bryce asked). Fine gold and trommel
-  pages rewritten. Check ranks late Jan 2027. PRs #9 and #10 are finished
-  articles that wait on Bryce.
+  pages rewritten. Check ranks late Jan 2027. Black sand and
+  highbanker articles (PRs #9, #10) published the same day.
 
 ## Next (only if Chase says leads turn into sales)
 

@@ -36,7 +36,8 @@ Auto-deploys from `main` (autoAlias to production).
 - `/blog/gold-wash-plant-vs-trommel/` rewritten: it now says what a gold trommel is and that our plants have one built in. The two pages link to each other.
 - Removed claims with no source: trommel recovery percentages, "25-40% higher recovery", trommel and plant price ranges, "trade-in programs". The $45,000-$185,000 plant price also came off the concentrator post.
 - Still on other posts, not sourced: trade-in lines in `choosing-right-size` and `buying-gold-wash-plant-from-usa`, and the $150,000-$400,000 total in the 2026 buyers guide. Ask Chase.
-- Next: check ranks in about 4 weeks (late Jan 2027). Drafts #9 (black sand) and #10 (highbanker) wait on Bryce to publish.
+- Next: check ranks in about 4 weeks (late Jan 2027). 
+- Later 31 Dec: Bryce said publish. `/blog/separating-gold-from-black-sand/` (PR #9) and `/blog/highbanker-vs-wash-plant/` (PR #10) are live, dated 31 Dec, linked from the fine gold and trommel pages. Fixed first: a miller table does not vibrate, and a mercury rules line that claimed too much. PR #11 (brand-facts links) is still a draft.
 
 ### 2026-09-17 — Chase said leads "stopped again"; they had not. Texted him the 17-lead list and a rev-share offer
 
