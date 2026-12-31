@@ -29,6 +29,14 @@ Auto-deploys from `main` (autoAlias to production).
 
 ## Session Log
 
+### 2026-12-31 (latest): Chase answered the two questions; pages changed in a draft pull request
+
+- Chase Shillig, email "Re: Two quick questions": trade-ins, "No we don't". Full setup, "55,000-550,000", meaning wash plant, water pump, hoses and spare parts kits. The desk had his words from the HQ task, not the email itself.
+- Trade-in lines removed from `choosing-right-size-gold-wash-plant` and `buying-gold-wash-plant-from-usa`.
+- 2026 buyers guide: the $150,000-$400,000 total is replaced by his range and his list in all three places (FAQ schema, quick-answer box, visible FAQ). They also say the excavator or loader is not in the figure, because his list has none and the old total did. `dateModified` set to 31 Dec.
+- Not changed, needs Bryce or Chase: the per-size "Investment" lines on that page ($150,000-$250,000, $250,000-$450,000, $500,000+) and the $250,000 example for a 100-ton plant. Nobody sourced them and his $55,000 low end does not fit the small tier.
+- Not published. A person must merge the pull request. Detail: `docs/notes.md`, "Two questions for Chase Shillig".
+
 ### 2026-12-31: Leads are also copied to Hoodoo's leads database
 
 - Bryce asked for every client's leads in one place: https://hq.usehoodoo.ai/leads. `api/submit-lead.js` save a copy (`api/_hoodoo-leads.js`), then mark whether the client was told. Everything the form did before still happens, and a database failure never stops the email.
