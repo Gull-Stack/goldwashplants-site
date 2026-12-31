@@ -32,7 +32,8 @@ Auto-deploys from `main` (autoAlias to production).
 ### 2026-12-31 (close): old per-size prices removed from the 2026 buyers guide
 
 - Pull request #12 (Chase's answers) was merged 31 Dec at 4:38 PM MT.
-- Bryce Morgan said to remove the per-size "Investment" lines ($150,000-$250,000, $250,000-$450,000, $500,000+). Chase never gave them and they did not fit his $55,000 to $550,000 range. The page now has one price: his.
+- Bryce Morgan said to remove the per-size "Investment" lines ($150,000-$250,000, $250,000-$450,000, $500,000+). Chase never gave them and they did not fit his $55,000 to $550,000 range. For wash plants the page now has one price: his.
+- Still on that page, not checked with Chase: a trommel price of $80,000-$500,000 in the comparison table, and a payback example that says 10 months. Its own numbers ($250,000 / $3,000 a day) give about 83 working days.
 - The payback example keeps $250,000, now labelled "an example figure, not a quote".
 
 ### 2026-12-31 (latest): Chase answered the two questions; pages changed in a draft pull request
