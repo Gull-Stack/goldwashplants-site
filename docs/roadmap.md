@@ -17,9 +17,7 @@ more sales. If he does not, the retainer stays and we spend no more effort.
   until he answers.
 
 - **Chase answered (email, 31 Dec 2026):** no trade-ins; a full setup is $55,000 to
-  $550,000. The pages are changed in a draft pull request that a person must merge.
-  Open for Bryce: the per-size "Investment" lines in the 2026 buyers guide no longer
-  fit his range (`docs/notes.md`).
+  $550,000. The pages are live, and the old per-size prices are removed (`docs/notes.md`).
 
 - **Ranking fix shipped 31 Dec 2026** (Bryce asked). Fine gold and trommel
   pages rewritten. Check ranks late Jan 2027. Black sand and

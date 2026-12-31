@@ -29,6 +29,12 @@ Auto-deploys from `main` (autoAlias to production).
 
 ## Session Log
 
+### 2026-12-31 (close): old per-size prices removed from the 2026 buyers guide
+
+- Pull request #12 (Chase's answers) was merged 31 Dec at 4:38 PM MT.
+- Bryce Morgan said to remove the per-size "Investment" lines ($150,000-$250,000, $250,000-$450,000, $500,000+). Chase never gave them and they did not fit his $55,000 to $550,000 range. The page now has one price: his.
+- The payback example keeps $250,000, now labelled "an example figure, not a quote".
+
 ### 2026-12-31 (latest): Chase answered the two questions; pages changed in a draft pull request
 
 - Chase Shillig, email "Re: Two quick questions": trade-ins, "No we don't". Full setup, "55,000-550,000", meaning wash plant, water pump, hoses and spare parts kits. The desk had his words from the HQ task, not the email itself.
