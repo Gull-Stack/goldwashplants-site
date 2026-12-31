@@ -28,6 +28,17 @@ a number that Chase wrote is not "setting a price". Never use a number he did no
 If the answer is unclear, or covers only one question, do the clear part and say what is missing.
 Then run `npm run build`, add a session log entry, and open a draft pull request. Merging to main publishes the site.
 
+**Answered 31 Dec 2026** (Chase, email thread "Re: Two quick questions", as relayed in the HQ task):
+- Trade-ins: "No we don't". Both list items removed.
+- Full setup: "55,000-550,000", meaning wash plant, water pump, hoses and spare parts kits. All three
+  places in the buyers guide now say that, and say the excavator or loader is not in the figure
+  (his list does not include one; the old total did).
+- Not changed, for Bryce or Chase to decide: the buyers guide still has per-size "Investment" lines
+  ($150,000-$250,000 small, $250,000-$450,000 medium, $500,000+ large) and a $250,000 example cost
+  for a 100-ton plant. Chase did not write those, and his low end of $55,000 is far below the small
+  tier. The same page also says "we quote each wash plant ... rather than publish a list price".
+- Not touched: root `blog/*.html` files are old pre-Eleventy copies that the build does not read.
+
 ## Who
 
 - **Chase Shillig** — owner, chase@goldwashplants.com, +1 661-810-1844, texts
