@@ -29,6 +29,14 @@ Auto-deploys from `main` (autoAlias to production).
 
 ## Session Log
 
+### 2026-12-31: Leads are also copied to Hoodoo's leads database
+
+- Bryce asked for every client's leads in one place: https://hq.usehoodoo.ai/leads. `api/submit-lead.js` save a copy (`api/_hoodoo-leads.js`), then mark whether the client was told. Everything the form did before still happens, and a database failure never stops the email.
+- Sales pitches and spam that the filter catches are not copied. `LEADS_DATABASE_URL` (Vercel, Production) is this site's own login: it can add leads, not read them.
+- Disclosed on the privacy page. The client was not told (Bryce: "without asking the clients first").
+- Tested with faked email against the real database. The first real lead is the live proof.
+- Known gap: if the email call itself crashes, the copy shows "Not confirmed with the client", not "Did not reach the client".
+
 ### 2026-12-31 (later): Two questions go to Chase; the Mac mini desk edits the site when he answers
 
 - Questions to Chase Shillig from bryce@usehoodoo.ai: does he take trade-ins, and is $150,000 to $400,000 fair for a full small setup. Bryce Morgan asked for the email and for the mini to act on the answer.
