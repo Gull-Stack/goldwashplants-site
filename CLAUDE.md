@@ -29,6 +29,12 @@ Auto-deploys from `main` (autoAlias to production).
 
 ## Session Log
 
+### 2026-12-31 (evening): Chase sent a price for each model; trommel question sent
+
+- Chase Shillig emailed prices for M30, M50, M100, M200 and M300 (`docs/notes.md`). He expected a pricing page. None exists. Nothing is published yet.
+- Bryce Morgan approved asking Chase if $80,000 to $500,000 is right for a trommel. Sent from bryce@usehoodoo.ai in the same thread. Waiting.
+- Next: Bryce decides on a pricing page. Fix the trommel cell when Chase answers.
+
 ### 2026-12-31 (close): old per-size prices removed from the 2026 buyers guide
 
 - Pull request #12 (Chase's answers) was merged 31 Dec at 4:38 PM MT.

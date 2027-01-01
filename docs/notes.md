@@ -37,6 +37,12 @@ Then run `npm run build`, add a session log entry, and open a draft pull request
   ($150,000-$250,000 small, $250,000-$450,000 medium, $500,000+ large) and a $250,000 example cost
   for a 100-ton plant. Chase did not write those, and his low end of $55,000 is far below the small
   tier. The same page also says "we quote each wash plant ... rather than publish a list price".
+- **Chase's prices, his words (email, 31 Dec 2026, 5:19 PM MT):** M30 $55,000. M50 $66,500. M100 $129,000
+  without pump. M200 $198,000 without pump. M300 $330,000 without pump. He wrote them in answer to
+  "what's the full setup range for each size?" and asked where the articles are. He also said "I thought we had
+  a pricing page with everything in it". There is none: `/pricing/` redirects to `/products/`, which shows no prices.
+  NOT published. Bryce Morgan decides whether prices go on the site.
+- Trommel price ($80,000-$500,000, buyers guide comparison table): asked Chase by email 31 Dec 2026, same thread. Waiting.
 - Not touched: root `blog/*.html` files are old pre-Eleventy copies that the build does not read.
 
 ## Who
