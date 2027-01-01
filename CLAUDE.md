@@ -29,6 +29,14 @@ Auto-deploys from `main` (autoAlias to production).
 
 ## Session Log
 
+### 2027-01-01: Pricing page published; free shipping claim removed
+
+- Pull request #13 is merged. `/pricing/` is live with Chase Shillig's five prices and a "Pricing" link in the top menu.
+- Cost guide: "Continental US shipping is free" is gone. It says "We quote shipping to your location". A customer had asked Chase about it.
+- 2026 buyers guide: trommels are "From $50,000, depending on the build" (Chase's figure).
+- Emailed Chase from bryce@usehoodoo.ai: both changes, and do the M30 and M50 prices include a water pump? Waiting.
+- Next: when he answers, change "Ask us" in the pump column of `src/pricing.njk` for M30 and M50, and any page that repeats it.
+
 ### 2026-12-31 (night): pricing page built, in preview only
 
 - Bryce Morgan asked for a pricing page with Chase Shillig's five prices. `/pricing/` (`src/pricing.njk`) is on branch `pricing-page`. Merging to main publishes it.

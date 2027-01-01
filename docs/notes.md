@@ -10,9 +10,9 @@ Never put passwords, API keys, or tokens in this file.
 
 - Trommels: "all over the place", "from 50k" up to whatever someone wants to build. The 2026 buyers guide now says "From $50,000, depending on the build".
 - Shipping: a customer told Chase they saw shipping was included or free. Chase asked Bryce Morgan if the site says that.
-  It did, in one line of `src/blog/gold-wash-plant-cost-guide.njk`. The `pricing-page` branch changes it to "We quote shipping to your location".
+  It did, in one line of `src/blog/gold-wash-plant-cost-guide.njk`. Changed to "We quote shipping to your location", live 1 Jan 2027.
   Chase has not said what his shipping policy is. Do not write "free" or "included" unless he does.
-- Still open: do the M30 and M50 prices include a water pump?
+- Still open: do the M30 and M50 prices include a water pump? Asked by email 1 Jan 2027.
 
 ## Two questions for Chase Shillig (emailed 31 Dec 2026): what to change when he answers
 
@@ -49,7 +49,7 @@ Then run `npm run build`, add a session log entry, and open a draft pull request
   without pump. M200 $198,000 without pump. M300 $330,000 without pump. He wrote them in answer to
   "what's the full setup range for each size?" and asked where the articles are. He also said "I thought we had
   a pricing page with everything in it". There is none: `/pricing/` redirects to `/products/`, which shows no prices.
-  NOT published. Bryce Morgan decides whether prices go on the site.
+  Published 1 Jan 2027 on `/pricing/` (that redirect is gone). Bryce Morgan approved it.
 - Trommel price: answered 31 Dec 2026 ("from 50k"). See the top section of this file. Do not put $80,000-$500,000 back.
 - Not touched: root `blog/*.html` files are old pre-Eleventy copies that the build does not read.
 
