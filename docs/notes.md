@@ -50,7 +50,7 @@ Then run `npm run build`, add a session log entry, and open a draft pull request
   "what's the full setup range for each size?" and asked where the articles are. He also said "I thought we had
   a pricing page with everything in it". There is none: `/pricing/` redirects to `/products/`, which shows no prices.
   NOT published. Bryce Morgan decides whether prices go on the site.
-- Trommel price ($80,000-$500,000, buyers guide comparison table): asked Chase by email 31 Dec 2026, same thread. Waiting.
+- Trommel price: answered 31 Dec 2026 ("from 50k"). See the top section of this file. Do not put $80,000-$500,000 back.
 - Not touched: root `blog/*.html` files are old pre-Eleventy copies that the build does not read.
 
 ## Who
