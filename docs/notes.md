@@ -6,6 +6,14 @@ narrative belongs in the CLAUDE.md Session Log.
 Write for someone who was not in the room: no "as discussed", no bare pronouns.
 Never put passwords, API keys, or tokens in this file.
 
+## Chase Shillig on trommels and shipping (email, 31 Dec 2026, 7:12 PM MT)
+
+- Trommels: "all over the place", "from 50k" up to whatever someone wants to build. The 2026 buyers guide now says "From $50,000, depending on the build".
+- Shipping: a customer told Chase they saw shipping was included or free. Chase asked Bryce Morgan if the site says that.
+  It did, in one line of `src/blog/gold-wash-plant-cost-guide.njk`. The `pricing-page` branch changes it to "We quote shipping to your location".
+  Chase has not said what his shipping policy is. Do not write "free" or "included" unless he does.
+- Still open: do the M30 and M50 prices include a water pump?
+
 ## Two questions for Chase Shillig (emailed 31 Dec 2026): what to change when he answers
 
 Bryce Morgan asked for this on 31 Dec 2026: when Chase answers, the Mac mini desk
