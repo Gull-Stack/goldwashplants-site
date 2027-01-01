@@ -29,6 +29,14 @@ Auto-deploys from `main` (autoAlias to production).
 
 ## Session Log
 
+### 2026-12-31 (night): pricing page built, in preview only
+
+- Bryce Morgan asked for a pricing page with Chase Shillig's five prices. `/pricing/` (`src/pricing.njk`) is on branch `pricing-page`. Merging to main publishes it.
+- Pages and posts that said "we do not publish a list price" now give the same prices. The old `/pricing` redirect to `/products/` is gone; `/wash-plant-pricing` goes to `/pricing/`.
+- The M100 example in `alluvial-vs-hard-rock` now uses $129,000, so its totals changed to $329,000-$529,000 and $729,000-$1,329,000.
+- The header uses the menu button up to 1180px wide. Before, the links wrapped and crowded the logo on tablets.
+- Ask Chase: do the M30 and M50 prices include a pump (the page says "Ask us")? Is US shipping free? The cost guide says so; nobody has confirmed it.
+
 ### 2026-12-31 (evening): Chase sent a price for each model; trommel question sent
 
 - Chase Shillig emailed prices for M30, M50, M100, M200 and M300 (`docs/notes.md`). He expected a pricing page. None exists. Nothing is published yet.
