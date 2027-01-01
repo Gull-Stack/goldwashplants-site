@@ -16,6 +16,8 @@ more sales. If he does not, the retainer stays and we spend no more effort.
   question: how many did he talk to, and did any buy? Nothing below starts
   until he answers.
 
+- **Asked Chase again by email 1 Jan 2027:** did any of the 17 leads buy? Waiting. Pricing page is live.
+
 - **Chase answered (email, 31 Dec 2026):** no trade-ins; a full setup is $55,000 to
   $550,000. The pages are live, and the old per-size prices are removed (`docs/notes.md`).
 

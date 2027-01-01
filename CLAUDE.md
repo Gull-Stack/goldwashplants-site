@@ -32,7 +32,10 @@ Auto-deploys from `main` (autoAlias to production).
 ### 2027-01-01 (later): M30 and M50 prices include a pump and hoses
 
 - Chase Shillig confirmed it by email. The pricing page, FAQ, 50 ton page, cost guide, llms.txt and both brand-facts.json files now say so.
-- All of Chase's answers from this thread are on the site. Nothing is waiting on him.
+- All of Chase's answers from this thread are on the site.
+- Emailed Chase 1 Jan 2027: prices are live, the ranking work (fine gold, trommel, black sand, highbanker, pricing page), ranks checked again at the end of January.
+  Asked if any of the 17 September leads bought. Waiting.
+- Bryce Morgan chose not to tell Chase about the December ranking drop. Do not raise it in a message to Chase unless Bryce says so.
 
 ### 2027-01-01: Pricing page published; free shipping claim removed
 
