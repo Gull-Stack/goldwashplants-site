@@ -40,7 +40,7 @@ function walk(dir, acc = []) {
   return acc;
 }
 
-const wanted = [/^\/$/, /^\/how-it-works\/$/, /^\/compare\/$/, /^\/examples\/$/, /^\/faq\/$/, /^\/locations\//, /^\/blog\//, /^\/contact\/$/];
+const wanted = [/^\/$/, /^\/how-it-works\/$/, /^\/pricing\/$/, /^\/compare\/$/, /^\/examples\/$/, /^\/faq\/$/, /^\/locations\//, /^\/blog\//, /^\/contact\/$/];
 const pages = walk(OUT)
   .map((p) => ({ url: p.slice(OUT.length).replace(/index\.html$/, "").replace(/\\/g, "/"), file: p }))
   .filter((p) => wanted.some((re) => re.test(p.url)))
