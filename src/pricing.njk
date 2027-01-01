@@ -4,7 +4,7 @@ title: "Gold Wash Plant Prices 2027 | M30 to M300 | USA Made"
 description: "Gold wash plant prices by model: M30 $55,000, M50 $66,500, M100 $129,000, M200 $198,000, M300 $330,000. See what is included, then get a quote for your site."
 permalink: /pricing/
 plants:
-  - { model: "M30", tph: 30, price: "55,000", raw: 55000, fit: "Small claims and testing", url: "/products/50-ton/", pump: "Ask us" }
+  - { model: "M30", tph: 30, price: "55,000", raw: 55000, fit: "Small claims and testing", url: "/blog/choosing-right-size-gold-wash-plant/#m30", cta: "See the sizing guide", pump: "Ask us" }
   - { model: "M50", tph: 50, price: "66,500", raw: 66500, fit: "Small operations", url: "/products/50-ton/", pump: "Ask us" }
   - { model: "M100", tph: 100, price: "129,000", raw: 129000, fit: "Growing operations", url: "/products/100-ton/", pump: "Not included" }
   - { model: "M200", tph: 200, price: "198,000", raw: 198000, fit: "Commercial mining", url: "/products/200-ton/", pump: "Not included" }
@@ -30,7 +30,7 @@ faqs:
       "description": "{{ p.tph }} ton per hour gold wash plant, built to order in the USA.",
       "image": "https://goldwashplants.com/images/gold-wash-plant.jpg",
       "brand": { "@type": "Brand", "name": "Gold Wash Plants" },
-      "offers": { "@type": "Offer", "price": "{{ p.raw }}", "priceCurrency": "USD", "availability": "https://schema.org/MadeToOrder", "url": "https://goldwashplants.com/pricing/#{{ p.model | lower }}" }
+      "offers": { "@type": "Offer", "price": "{{ p.raw }}", "priceCurrency": "USD", "url": "https://goldwashplants.com/pricing/#{{ p.model | lower }}" }
     } }{% if not loop.last %},{% endif %}
     {%- endfor %}
   ]
@@ -102,7 +102,7 @@ faqs:
           <td class="wide" data-label="Capacity">{{ p.tph }} tons per hour</td>
           <td class="wide" data-label="Water pump">{{ p.pump }}</td>
           <td class="wide" data-label="Best for">{{ p.fit }}</td>
-          <td class="wide link"><a href="{{ p.url }}" aria-label="See the {{ p.model }}">See the plant</a></td>
+          <td class="wide link"><a href="{{ p.url }}" aria-label="{{ p.cta or 'See the plant' }}: {{ p.model }}">{{ p.cta or "See the plant" }}</a></td>
         </tr>
         {%- endfor %}
       </tbody>
