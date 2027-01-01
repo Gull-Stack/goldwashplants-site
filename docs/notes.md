@@ -12,7 +12,7 @@ Never put passwords, API keys, or tokens in this file.
 - Shipping: a customer told Chase they saw shipping was included or free. Chase asked Bryce Morgan if the site says that.
   It did, in one line of `src/blog/gold-wash-plant-cost-guide.njk`. Changed to "We quote shipping to your location", live 1 Jan 2027.
   Chase has not said what his shipping policy is. Do not write "free" or "included" unless he does.
-- Still open: do the M30 and M50 prices include a water pump? Asked by email 1 Jan 2027.
+- Pump, his words (email, 1 Jan 2027, 1:13 AM MT): "Yes the m30 and m50 do include water pumps and hoses." M100 and up do not include a pump.
 
 ## Two questions for Chase Shillig (emailed 31 Dec 2026): what to change when he answers
 

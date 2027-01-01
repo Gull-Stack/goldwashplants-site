@@ -29,6 +29,11 @@ Auto-deploys from `main` (autoAlias to production).
 
 ## Session Log
 
+### 2027-01-01 (later): M30 and M50 prices include a pump and hoses
+
+- Chase Shillig confirmed it by email. The pricing page, FAQ, 50 ton page, cost guide, llms.txt and both brand-facts.json files now say so.
+- All of Chase's answers from this thread are on the site. Nothing is waiting on him.
+
 ### 2027-01-01: Pricing page published; free shipping claim removed
 
 - Pull request #13 is merged. `/pricing/` is live with Chase Shillig's five prices and a "Pricing" link in the top menu.
